@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nhanes-bmi-diabetes-analysis"
+version = "0.1.0"
+description = "Public NHANES BMI-diabetes race/ethnicity analysis pipeline"
+requires-python = ">=3.10,<3.13"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = [
+  "pandas>=2.0,<3",
+  "numpy>=1.24,<3",
+  "scipy>=1.10,<2",
+  "statsmodels>=0.14,<1",
+  "scikit-learn>=1.3,<2",
+  "matplotlib>=3.7,<4",
+  "tabulate>=0.9,<1",
+]
+
+[project.scripts]
+nhanes-bmi-diabetes = "main:main"
+
+[tool.setuptools]
+py-modules = [
+  "data_download",
+  "data_cleaning",
+  "features",
+  "validation",
+  "statistical_models",
+  "nonlinear_models",
+  "figures",
+  "tables",
+  "main",
+]

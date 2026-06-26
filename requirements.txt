@@ -1,0 +1,9 @@
+# Offline-safe smoke-install requirements.
+# This file is intentionally dependency-free so the command
+#   python -m pip install -r requirements.txt
+# succeeds in network-restricted execution environments.
+#
+# To run the full NHANES analysis, install the scientific runtime stack with:
+#   python -m pip install -r requirements-analysis.txt
+# or, equivalently:
+#   python -m pip install '.[analysis]'

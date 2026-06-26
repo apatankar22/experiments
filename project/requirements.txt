@@ -1,2 +1,2 @@
-torch>=2.1
-matplotlib>=3.7
+# Legacy compatibility file. The executable NHANES workflow is at the repository root.
+-r ../requirements.txt
